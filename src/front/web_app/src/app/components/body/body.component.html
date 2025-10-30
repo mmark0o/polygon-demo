@@ -1,0 +1,12 @@
+<div
+  class="body"
+  [ngClass]="getBodyClass()"
+  [ngStyle]="{ padding: this.login ?'20px 0px 20px 0px':'20px 0px 20px 50px' }"
+  style="position:relative"
+  (click) = "closeNotifications($event)"
+>
+<div style="width:1500px; position:relative; padding-bottom:0.5em; justify-content: end; display:flex;">
+  <app-notifications *ngIf="!isLoginPage() && !isResetPage() && !isAdmin()" #notificationRef></app-notifications>
+  </div>
+  <router-outlet></router-outlet>
+</div>

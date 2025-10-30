@@ -1,0 +1,40 @@
+.chart-box {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 790px;
+    margin: auto;
+}
+
+.chart-container {
+    width: 700px;
+    display: flex;
+}
+
+.small-column {
+    width: 40px;
+}
+
+.large-column {
+    max-width: 700px;
+    overflow-x: scroll;
+}
+
+#scroll_container {
+    /*width: calc(700px - 40px);calc(1600px - 40px);*/
+    height: 500px;
+}
+  
+h5{
+    text-align: center;
+    width: 100%;
+}
+
+#hist_wrapper{
+    background-color: white;
+    box-shadow: rgba(0, 0, 0, 0.1) 0px 1px 3px 0.5px;  
+    width: 790px;
+    margin: auto;
+    padding:1em;
+    margin-bottom: 2em;
+}
